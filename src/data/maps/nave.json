@@ -1,0 +1,92 @@
+{
+ "id": "nave",
+ "name": "Igreja — Nave e Presbitério",
+ "width": 20,
+ "height": 24,
+ "tiles": [
+  "####################",
+  "#SSSSSSSSKKSSSSSSSS#",
+  "#SSSSSSSAAAASSSSSSS#",
+  "#SSSSSSSAAAASSSSSSS#",
+  "#SSSKSSSSSSSSSSSSSSD",
+  "#SSSSSSSSSSSSSSSSSS#",
+  "#SSSSSSSSSSSSSSSSSS#",
+  "#........CC........#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#.PPPPPP.CC.PPPPPP.#",
+  "#........CC........#",
+  "#........CC........#",
+  "#........CC........#",
+  "#########DD#########"
+ ],
+ "areas": [
+  {
+   "id": "presbiterio",
+   "x": 1,
+   "y": 1,
+   "w": 18,
+   "h": 6
+  }
+ ],
+ "doors": [
+  {
+   "x": 9,
+   "y": 23,
+   "to": "exterior",
+   "spawn": "from-nave"
+  },
+  {
+   "x": 10,
+   "y": 23,
+   "to": "exterior",
+   "spawn": "from-nave"
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "to": "sacristia",
+   "spawn": "from-nave"
+  }
+ ],
+ "spawns": {
+  "from-exterior": [
+   10,
+   22
+  ],
+  "from-sacristia": [
+   18,
+   4
+  ]
+ },
+ "objects": [
+  {
+   "id": "altar",
+   "x": 9,
+   "y": 3,
+   "dialog": "altar"
+  },
+  {
+   "id": "ambao",
+   "x": 4,
+   "y": 4,
+   "dialog": "ambao"
+  },
+  {
+   "id": "imagem-aparecida",
+   "x": 9,
+   "y": 1,
+   "dialog": "imagem-aparecida"
+  }
+ ],
+ "npcs": []
+}

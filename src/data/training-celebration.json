@@ -1,0 +1,53 @@
+{
+  "celebration": {
+    "date": "2000-01-01",
+    "id": "treino-to-14-terca",
+    "name": "Terça-feira da 14ª Semana do Tempo Comum (missa de treino)",
+    "season": "comum",
+    "rank": "feria",
+    "color": "verde",
+    "isPrecept": false,
+    "hasMass": true,
+    "readingsKey": "semanal/II/to-14-2",
+    "lectionaryVolume": "semanal",
+    "simplification": true
+  },
+  "readings": {
+    "key": "semanal/II/to-14-2",
+    "firstReading": { "ref": "Os 8,4-7.11-13", "title": "Primeira leitura", "summary": "O profeta denuncia os ídolos feitos por mãos humanas." },
+    "psalm": { "ref": "Sl 113B(115)", "title": "Salmo", "summary": "Confia no Senhor, ele é teu auxílio e teu escudo." },
+    "gospel": { "ref": "Mt 9,32-38", "title": "Evangelho", "summary": "A messe é grande, mas os operários são poucos." }
+  },
+  "requirements": [
+    {
+      "ribbon": "proprio",
+      "book": "missal",
+      "accepted": ["proprio-to-14"],
+      "explanation": "Próprio do dia: hoje é dia de semana da 14ª Semana do Tempo Comum, então a fita vai no formulário da 14ª Semana."
+    },
+    {
+      "ribbon": "ordinario",
+      "book": "missal",
+      "accepted": ["ordinario"],
+      "explanation": "Ordinário da Missa: são as partes que se repetem em toda missa (ritos iniciais, Glória, Creio, etc.)."
+    },
+    {
+      "ribbon": "prefacio",
+      "book": "missal",
+      "accepted": ["prefacio-comum-1", "prefacio-comum-2", "prefacio-comum-3", "prefacio-comum-4"],
+      "explanation": "Prefácio: em dia de semana do Tempo Comum usa-se um dos Prefácios Comuns. Os prefácios do Advento, Quaresma e Páscoa são de outros tempos."
+    },
+    {
+      "ribbon": "oracao-eucaristica",
+      "book": "missal",
+      "accepted": ["oe-2", "oe-3", "oe-1"],
+      "explanation": "Oração Eucarística: com um Prefácio Comum pode-se usar a I, II ou III. A IV tem prefácio próprio e não combina com o Prefácio Comum."
+    },
+    {
+      "ribbon": "leituras",
+      "book": "lec-semanal",
+      "accepted": ["sem-to-14-2"],
+      "explanation": "Leituras: dia de semana usa o Lecionário Semanal (não o Dominical), na terça-feira da 14ª semana."
+    }
+  ]
+}

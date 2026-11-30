@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+# Capacitor / Android build outputs
+android/app/build/
+android/.gradle/
+android/local.properties
+ios/App/Pods/
+# Claude Code local settings
+.claude/settings.local.json
+# Fotos reais de referência (pessoas e igreja) — ficam só no PC, não vão para o repositório público
+requisitos/*.png
+requisitos/*.jpg
+requisitos/*.jpeg

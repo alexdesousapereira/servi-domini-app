@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "campaign": { "phase": "treino" },
+  "training": {
+    "step": "objetos-liturgicos",
+    "completedSteps": ["chegada", "conhecer-heliara", "sacristia-veste"],
+    "attempts": {},
+    "seen": ["galhetas"]
+  },
+  "currentDay": null,
+  "history": {},
+  "flags": {},
+  "player": { "outfit": "acolito", "location": "sacristia", "x": 120, "y": 80 },
+  "stats": { "massesServed": 0, "perfectMarkings": 0 }
+}

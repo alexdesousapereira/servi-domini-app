@@ -1,0 +1,55 @@
+{
+  "narrador-inicio": [
+    { "speaker": "narrador", "text": "Eloi Mendes. Paróquia Nossa Senhora Aparecida." },
+    { "speaker": "alex", "text": "Hoje é o meu primeiro dia como acólito... A Heliara disse que ia me esperar na porta da igreja." }
+  ],
+  "heliara-boas-vindas": [
+    { "speaker": "heliara", "text": "Alex! Que bom que você veio. Seja bem-vindo aos acólitos!" },
+    { "speaker": "heliara", "text": "Servir no altar é ajudar o padre e a comunidade a rezar bem. A gente aprende fazendo." },
+    { "speaker": "heliara", "text": "Vamos para a sacristia. É a porta à direita do altar, lá dentro. Te espero lá!" }
+  ],
+  "heliara-sacristia": [
+    { "speaker": "heliara", "text": "Essa é a sacristia. Aqui a gente se prepara antes de toda missa." },
+    { "speaker": "heliara", "text": "Primeiro, a túnica. Ela fica no armário ali. Vai lá!" }
+  ],
+  "heliara-tunica": [
+    { "speaker": "heliara", "text": "Ficou ótima! A túnica branca lembra o nosso batismo." },
+    { "speaker": "heliara", "text": "Agora conheça os objetos na credência: as galhetas, o cálice e a sineta." }
+  ],
+  "heliara-objetos": [
+    { "speaker": "heliara", "text": "Muito bem! Você vai cuidar de tudo isso durante a missa." },
+    { "speaker": "heliara", "text": "Mas o trabalho mais importante antes da missa é preparar os livros. Dá uma olhada no Missal, ali na estante." }
+  ],
+  "heliara-missal-intro": [
+    { "speaker": "heliara", "text": "O Missal Romano tem as orações que o padre reza. Ele tem fitas coloridas para marcar as páginas." },
+    { "speaker": "heliara", "text": "Hoje é terça-feira da 14ª Semana do Tempo Comum. Precisamos marcar quatro fitas:" },
+    { "speaker": "heliara", "text": "o Próprio do dia, o Ordinário da Missa, o Prefácio e a Oração Eucarística." },
+    { "speaker": "heliara", "text": "Use a estante do missal e coloque cada fita no lugar certo. Se errar, eu te explico!" }
+  ],
+  "heliara-missal-ok": [
+    { "speaker": "heliara", "text": "Perfeito! Com o missal marcado, o padre não precisa ficar procurando página durante a missa." }
+  ],
+  "heliara-lecionario-intro": [
+    { "speaker": "heliara", "text": "Agora as leituras. Elas ficam nos lecionários, e são três:" },
+    { "speaker": "heliara", "text": "o Dominical, para domingos e solenidades; o Semanal, para os dias de semana; e o Santoral, para as festas dos santos." },
+    { "speaker": "heliara", "text": "Escolha o lecionário certo para hoje e marque as leituras." }
+  ],
+  "heliara-lecionario-ok": [
+    { "speaker": "heliara", "text": "Isso mesmo! Dia de semana, Lecionário Semanal." },
+    { "speaker": "heliara", "text": "Vem falar comigo quando estiver pronto." }
+  ],
+  "heliara-conclusao": [
+    { "speaker": "heliara", "text": "Alex, você foi muito bem! Pode se considerar um acólito da nossa paróquia." },
+    { "speaker": "heliara", "text": "Vou te colocar no grupo dos acólitos. Lá eu mando a escala e os avisos." },
+    { "speaker": "heliara", "text": "A partir de agora, cada dia tem a sua missa. Fique de olho no calendário!" }
+  ],
+  "treino-concluido": [
+    { "speaker": "narrador", "text": "Treino concluído! Alex agora é acólito da Paróquia Nossa Senhora Aparecida." }
+  ],
+  "heliara-aguarda": [
+    { "speaker": "heliara", "text": "Estou aqui se precisar. Veja o objetivo no alto da tela." }
+  ],
+  "marcacao-erro-intro": [
+    { "speaker": "heliara", "text": "Quase! Vamos ver o que ficou fora do lugar:" }
+  ]
+}

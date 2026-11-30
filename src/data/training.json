@@ -1,0 +1,66 @@
+[
+  {
+    "id": "chegada",
+    "location": "exterior",
+    "objective": "Fale com Heliara na porta da igreja",
+    "introDialog": "narrador-inicio",
+    "doneDialog": "heliara-boas-vindas",
+    "completeWhen": { "event": "talk", "target": "heliara" }
+  },
+  {
+    "id": "conhecer-heliara",
+    "location": "nave",
+    "objective": "Entre na igreja e vá até a sacristia (porta à direita do altar)",
+    "doneDialog": "heliara-sacristia",
+    "completeWhen": { "event": "enter", "target": "sacristia" }
+  },
+  {
+    "id": "sacristia-veste",
+    "location": "sacristia",
+    "objective": "Vista a túnica: use o armário",
+    "doneDialog": "heliara-tunica",
+    "completeWhen": { "event": "interact", "target": "armario" }
+  },
+  {
+    "id": "objetos-liturgicos",
+    "location": "sacristia",
+    "objective": "Conheça os objetos da credência: galhetas, cálice e sineta",
+    "doneDialog": "heliara-objetos",
+    "completeWhen": { "event": "interactAll", "targets": ["galhetas", "calice", "sineta"] }
+  },
+  {
+    "id": "missal-intro",
+    "location": "sacristia",
+    "objective": "Examine o Missal Romano na estante",
+    "doneDialog": "heliara-missal-intro",
+    "completeWhen": { "event": "interact", "target": "missal" }
+  },
+  {
+    "id": "marcar-exemplo",
+    "location": "sacristia",
+    "objective": "Marque as fitas do Missal para a missa de hoje (estante do missal)",
+    "doneDialog": "heliara-missal-ok",
+    "completeWhen": { "event": "marking", "book": "missal" }
+  },
+  {
+    "id": "lecionario-intro",
+    "location": "sacristia",
+    "objective": "Examine os lecionários na estante ao lado",
+    "doneDialog": "heliara-lecionario-intro",
+    "completeWhen": { "event": "interact", "target": "lecionario" }
+  },
+  {
+    "id": "marcar-leituras-exemplo",
+    "location": "sacristia",
+    "objective": "Escolha o lecionário certo e marque as leituras de hoje",
+    "doneDialog": "heliara-lecionario-ok",
+    "completeWhen": { "event": "marking", "book": "lecionario" }
+  },
+  {
+    "id": "conclusao",
+    "location": "sacristia",
+    "objective": "Fale com Heliara para concluir o treino",
+    "doneDialog": "heliara-conclusao",
+    "completeWhen": { "event": "talk", "target": "heliara" }
+  }
+]

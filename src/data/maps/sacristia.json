@@ -1,0 +1,81 @@
+{
+ "id": "sacristia",
+ "name": "Sacristia",
+ "width": 16,
+ "height": 11,
+ "tiles": [
+  "################",
+  "#.KKK..KKKKK...#",
+  "#..............#",
+  "#..............#",
+  "#..............#",
+  "D.....KKKK.....#",
+  "#.....KKKK...K.#",
+  "#..............#",
+  "#............K.#",
+  "#..............#",
+  "################"
+ ],
+ "doors": [
+  {
+   "x": 0,
+   "y": 5,
+   "to": "nave",
+   "spawn": "from-sacristia"
+  }
+ ],
+ "spawns": {
+  "from-nave": [
+   1,
+   5
+  ]
+ },
+ "objects": [
+  {
+   "id": "armario",
+   "x": 3,
+   "y": 1,
+   "dialog": "armario"
+  },
+  {
+   "id": "galhetas",
+   "x": 7,
+   "y": 1,
+   "dialog": "galhetas"
+  },
+  {
+   "id": "calice",
+   "x": 9,
+   "y": 1,
+   "dialog": "calice"
+  },
+  {
+   "id": "sineta",
+   "x": 11,
+   "y": 1,
+   "dialog": "sineta"
+  },
+  {
+   "id": "missal",
+   "x": 13,
+   "y": 6,
+   "dialog": "missal"
+  },
+  {
+   "id": "lecionario",
+   "x": 13,
+   "y": 8,
+   "dialog": "lecionario"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "heliara",
+   "x": 10,
+   "y": 4,
+   "exceptSteps": [
+    "chegada"
+   ]
+  }
+ ]
+}

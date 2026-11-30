@@ -1,0 +1,35 @@
+{
+  "armario": [
+    { "speaker": "narrador", "text": "O armário das túnicas. Alex veste a túnica branca de acólito." }
+  ],
+  "armario-vestido": [
+    { "speaker": "narrador", "text": "As túnicas dos acólitos ficam guardadas aqui, limpas e passadas." }
+  ],
+  "galhetas": [
+    { "speaker": "narrador", "text": "As galhetas: uma com água e outra com vinho. O acólito as leva ao altar na preparação das oferendas." }
+  ],
+  "calice": [
+    { "speaker": "narrador", "text": "O cálice, onde o vinho será consagrado. Fica coberto com o sanguíneo, a pala e o véu até a preparação das oferendas." }
+  ],
+  "sineta": [
+    { "speaker": "narrador", "text": "A sineta. É tocada em momentos importantes da Oração Eucarística, para chamar a atenção de todos." }
+  ],
+  "missal": [
+    { "speaker": "narrador", "text": "O Missal Romano, com fitas coloridas para marcar as páginas da missa." }
+  ],
+  "lecionario": [
+    { "speaker": "narrador", "text": "Os três lecionários: Dominical, Semanal e Santoral." }
+  ],
+  "altar": [
+    { "speaker": "narrador", "text": "O altar. Só nos aproximamos dele com respeito e quando o serviço pede." }
+  ],
+  "ambao": [
+    { "speaker": "narrador", "text": "O ambão, de onde são proclamadas as leituras." }
+  ],
+  "imagem-aparecida": [
+    { "speaker": "narrador", "text": "A imagem de Nossa Senhora Aparecida, padroeira da paróquia." }
+  ],
+  "porta-fechada": [
+    { "speaker": "narrador", "text": "Agora não é hora de sair. Veja o objetivo no alto da tela." }
+  ]
+}

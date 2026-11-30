@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lec-dominical",
+    "name": "Lecionário Dominical",
+    "sections": [
+      { "id": "dom-advento-1-A", "label": "1º Domingo do Advento — Ano A", "page": 3, "group": "advento" },
+      { "id": "dom-advento-1-B", "label": "1º Domingo do Advento — Ano B", "page": 5, "group": "advento" },
+      { "id": "dom-advento-1-C", "label": "1º Domingo do Advento — Ano C", "page": 7, "group": "advento" },
+      { "id": "dom-to-14-A", "label": "14º Domingo do Tempo Comum — Ano A", "page": 402, "group": "comum" },
+      { "id": "dom-to-14-B", "label": "14º Domingo do Tempo Comum — Ano B", "page": 404, "group": "comum" },
+      { "id": "dom-to-14-C", "label": "14º Domingo do Tempo Comum — Ano C", "page": 406, "group": "comum" }
+    ]
+  },
+  {
+    "id": "lec-semanal",
+    "name": "Lecionário Semanal",
+    "sections": [
+      { "id": "sem-to-14-1", "label": "Tempo Comum, 14ª semana — segunda-feira", "page": 512, "group": "comum" },
+      { "id": "sem-to-14-2", "label": "Tempo Comum, 14ª semana — terça-feira", "page": 514, "group": "comum" },
+      { "id": "sem-to-14-3", "label": "Tempo Comum, 14ª semana — quarta-feira", "page": 516, "group": "comum" },
+      { "id": "sem-to-14-4", "label": "Tempo Comum, 14ª semana — quinta-feira", "page": 518, "group": "comum" },
+      { "id": "sem-to-15-2", "label": "Tempo Comum, 15ª semana — terça-feira", "page": 524, "group": "comum" }
+    ]
+  },
+  {
+    "id": "lec-santoral",
+    "name": "Lecionário Santoral",
+    "sections": [
+      { "id": "san-n-sra-aparecida", "label": "Nossa Senhora Aparecida (12/out)", "page": 301, "group": "santoral" },
+      { "id": "san-sao-jose", "label": "São José (19/mar)", "page": 88, "group": "santoral" },
+      { "id": "san-comum-santos", "label": "Comum dos Santos", "page": 650, "group": "comum" }
+    ]
+  }
+]

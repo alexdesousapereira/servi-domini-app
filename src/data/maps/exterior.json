@@ -1,0 +1,63 @@
+{
+ "id": "exterior",
+ "name": "Praça da Igreja",
+ "width": 30,
+ "height": 18,
+ "tiles": [
+  "TTTTTTTTTTTTTWWWWTTTTTTTTTTTTT",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
+  "T,,,,,,,WWWWWWDDWWWWWW,,,,,,,T",
+  "T,,,======================,,,T",
+  "T,,,======================T,,T",
+  "T,,,==FF==============FF==,,,T",
+  "T,,,======================,,,T",
+  "T,T,======================,,,T",
+  "T,,,======================,,,T",
+  "T,,,==FF==============FF==,,,T",
+  "T,,,======================,T,T",
+  "T,,,======================,,,T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "doors": [
+  {
+   "x": 14,
+   "y": 7,
+   "to": "nave",
+   "spawn": "from-exterior",
+   "requires": "chegada"
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "to": "nave",
+   "spawn": "from-exterior",
+   "requires": "chegada"
+  }
+ ],
+ "spawns": {
+  "start": [
+   14,
+   14
+  ],
+  "from-nave": [
+   14,
+   9
+  ]
+ },
+ "objects": [],
+ "npcs": [
+  {
+   "id": "heliara",
+   "x": 17,
+   "y": 9,
+   "duringSteps": [
+    "chegada"
+   ]
+  }
+ ]
+}

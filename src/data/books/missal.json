@@ -1,0 +1,25 @@
+{
+  "id": "missal",
+  "name": "Missal Romano",
+  "sections": [
+    { "id": "proprio-advento-1-dom", "label": "Advento — 1º Domingo", "page": 12, "group": "proprio" },
+    { "id": "proprio-quaresma-1-dom", "label": "Quaresma — 1º Domingo", "page": 98, "group": "proprio" },
+    { "id": "proprio-pascoa-dom", "label": "Domingo da Páscoa", "page": 172, "group": "proprio" },
+    { "id": "proprio-to-14", "label": "Tempo Comum — 14ª Semana", "page": 254, "group": "proprio" },
+    { "id": "proprio-to-15", "label": "Tempo Comum — 15ª Semana", "page": 256, "group": "proprio" },
+    { "id": "proprio-comum-santos", "label": "Comum dos Santos", "page": 610, "group": "proprio" },
+    { "id": "ordinario", "label": "Ordinário da Missa", "page": 401, "group": "ordinario" },
+    { "id": "prefacio-advento-1", "label": "Prefácio do Advento I", "page": 412, "group": "prefacio" },
+    { "id": "prefacio-quaresma-1", "label": "Prefácio da Quaresma I", "page": 420, "group": "prefacio" },
+    { "id": "prefacio-pascal-1", "label": "Prefácio Pascal I", "page": 430, "group": "prefacio" },
+    { "id": "prefacio-dominical-to-1", "label": "Prefácio dos Domingos do Tempo Comum I", "page": 440, "group": "prefacio" },
+    { "id": "prefacio-comum-1", "label": "Prefácio Comum I", "page": 456, "group": "prefacio" },
+    { "id": "prefacio-comum-2", "label": "Prefácio Comum II", "page": 457, "group": "prefacio" },
+    { "id": "prefacio-comum-3", "label": "Prefácio Comum III", "page": 458, "group": "prefacio" },
+    { "id": "prefacio-comum-4", "label": "Prefácio Comum IV", "page": 459, "group": "prefacio" },
+    { "id": "oe-1", "label": "Oração Eucarística I (Cânon Romano)", "page": 470, "group": "oracao-eucaristica" },
+    { "id": "oe-2", "label": "Oração Eucarística II", "page": 478, "group": "oracao-eucaristica" },
+    { "id": "oe-3", "label": "Oração Eucarística III", "page": 482, "group": "oracao-eucaristica" },
+    { "id": "oe-4", "label": "Oração Eucarística IV (com prefácio próprio)", "page": 488, "group": "oracao-eucaristica" }
+  ]
+}
