@@ -13,9 +13,25 @@ type Migration = (raw: Record<string, unknown>) => Record<string, unknown>;
  * Migrações v(n) → v(n+1). Índice = versão de origem.
  * Cada nova versão exige uma migração aqui + teste com fixture da versão anterior.
  */
-const MIGRATIONS: Record<number, Migration> = {};
+const MIGRATIONS: Record<number, Migration> = {
+  // v1 → v2: progresso da trilha. Quem já terminou o treino ganha a lição 1 concluída.
+  1: (raw) => {
+    const campaign = isRecord(raw.campaign) ? raw.campaign : {};
+    const trained = typeof campaign.phase === 'string' && campaign.phase !== 'treino';
+    return {
+      ...raw,
+      schemaVersion: 2,
+      progress: {
+        xp: trained ? 50 : 0,
+        lessons: trained ? { 'primeiro-dia': { stars: 3 } } : {},
+        daily: { date: '', done: [] },
+        streak: { count: 0 },
+      },
+    };
+  },
+};
 
-const LATEST = 1;
+const LATEST = 2;
 
 function isRecord(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -56,5 +72,6 @@ export function migrate(raw: unknown, defaults: () => GameSave): GameSave {
     throw new SaveError('Save com treino inválido.');
   }
   merged.player = { ...base.player, ...(isRecord(current.player) ? current.player : {}) } as GameSave['player'];
+  merged.progress = { ...base.progress, ...(isRecord(current.progress) ? current.progress : {}) } as GameSave['progress'];
   return merged;
 }

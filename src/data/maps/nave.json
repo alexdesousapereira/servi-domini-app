@@ -1,14 +1,16 @@
 {
  "id": "nave",
- "name": "Igreja — Nave e Presbitério",
+ "name": "Igreja Matriz — Nave",
+ "floor": ".",
  "width": 20,
- "height": 24,
+ "height": 25,
  "tiles": [
   "####################",
-  "#SSSSSSSSKKSSSSSSSS#",
+  "#VVVVVVVVVVVVVVVVVV#",
+  "#SSSSSSSSSSSSSSSSSS#",
   "#SSSSSSSAAAASSSSSSS#",
-  "#SSSSSSSAAAASSSSSSS#",
-  "#SSSKSSSSSSSSSSSSSSD",
+  "#SSSSSSSAAAASSSSSSSD",
+  "#SSSKSSSSSSSSSSSSSS#",
   "#SSSSSSSSSSSSSSSSSS#",
   "#SSSSSSSSSSSSSSSSSS#",
   "#........CC........#",
@@ -29,25 +31,88 @@
   "#........CC........#",
   "#########DD#########"
  ],
- "areas": [
+ "decor": [
   {
-   "id": "presbiterio",
-   "x": 1,
-   "y": 1,
-   "w": 18,
-   "h": 6
+   "sprite": "niche-aparecida",
+   "x": 8.5,
+   "y": 2,
+   "layer": "below"
+  },
+  {
+   "sprite": "altar",
+   "x": 8,
+   "y": 5
+  },
+  {
+   "sprite": "ambao",
+   "x": 4,
+   "y": 6
+  },
+  {
+   "sprite": "plant",
+   "x": 2,
+   "y": 3
+  },
+  {
+   "sprite": "plant",
+   "x": 17,
+   "y": 3
+  },
+  {
+   "sprite": "candle-stand",
+   "x": 7,
+   "y": 4
+  },
+  {
+   "sprite": "candle-stand",
+   "x": 12,
+   "y": 4
+  },
+  {
+   "sprite": "chandelier",
+   "x": 8.5,
+   "y": 12,
+   "layer": "above"
+  },
+  {
+   "sprite": "chandelier",
+   "x": 8.5,
+   "y": 18,
+   "layer": "above"
+  }
+ ],
+ "windows": [
+  {
+   "side": "left",
+   "rows": [
+    9,
+    12,
+    15,
+    18,
+    21
+   ]
+  },
+  {
+   "side": "right",
+   "rows": [
+    9,
+    12,
+    15,
+    18,
+    21
+   ]
   }
  ],
  "doors": [
   {
    "x": 9,
-   "y": 23,
+   "y": 24,
    "to": "exterior",
    "spawn": "from-nave"
   },
   {
    "x": 10,
-   "y": 23,
+   "y": 24,
    "to": "exterior",
    "spawn": "from-nave"
   },
@@ -61,7 +126,7 @@
  "spawns": {
   "from-exterior": [
    10,
-   22
+   23
   ],
   "from-sacristia": [
    18,
@@ -72,20 +137,23 @@
   {
    "id": "altar",
    "x": 9,
-   "y": 3,
-   "dialog": "altar"
+   "y": 4,
+   "dialog": "altar",
+   "label": "Ver"
   },
   {
    "id": "ambao",
    "x": 4,
-   "y": 4,
-   "dialog": "ambao"
+   "y": 5,
+   "dialog": "ambao",
+   "label": "Ver"
   },
   {
    "id": "imagem-aparecida",
    "x": 9,
-   "y": 1,
-   "dialog": "imagem-aparecida"
+   "y": 2,
+   "dialog": "imagem-aparecida",
+   "label": "Rezar"
   }
  ],
  "npcs": []

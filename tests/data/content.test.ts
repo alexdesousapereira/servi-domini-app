@@ -16,7 +16,7 @@ const books = [missal, ...lecionarios] as Book[];
 const dialogs: Record<string, { speaker: string; text: string }[]> = { ...dTreino, ...dObjetos };
 const maps = [exterior, nave, sacristia];
 const SPEAKERS = new Set(['heliara', 'alex', 'padre', 'narrador']);
-const TILE_CHARS = new Set(['#', 'W', 'T', 'P', 'A', 'K', 'F', '.', 'S', 'C', ',', '=', 'D']);
+const TILE_CHARS = new Set(['#', 'V', 'W', 'B', 'T', 'G', 'L', 'N', 'F', 'P', 'A', 'K', '.', 'S', 'C', ',', '=', 'R', 'D']);
 
 describe('livros', () => {
   it('sem duplicatas, páginas positivas, rótulos preenchidos', () => {
@@ -85,7 +85,7 @@ describe('mapas', () => {
   });
 
   it('spawns ficam em tiles livres', () => {
-    const solid = new Set(['#', 'W', 'T', 'P', 'A', 'K', 'F', 'D']);
+    const solid = new Set(['#', 'V', 'W', 'B', 'T', 'G', 'L', 'N', 'F', 'P', 'A', 'K', 'D']);
     for (const m of maps) {
       for (const [name, [x, y]] of Object.entries(m.spawns)) {
         expect(solid.has(m.tiles[y][x]), `${m.id}/${name}`).toBe(false);

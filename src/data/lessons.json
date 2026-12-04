@@ -1,0 +1,127 @@
+[
+  {
+    "id": "primeiro-dia",
+    "title": "Primeiro dia",
+    "subtitle": "A sacristia, a túnica e os objetos",
+    "icon": "ic-acolito",
+    "color": "#3fa45b",
+    "xp": 50,
+    "steps": [{ "type": "world", "title": "Vá até a igreja e siga a Heliara" }]
+  },
+  {
+    "id": "missal",
+    "title": "O Missal Romano",
+    "subtitle": "As fitas e as partes do Missal",
+    "icon": "ic-missal",
+    "color": "#b23a48",
+    "xp": 60,
+    "steps": [
+      { "type": "card", "icon": "ic-missal", "title": "O que é o Missal?", "text": "O Missal Romano é o livro com as orações que o padre reza na Missa: a oração do dia, os prefácios, as Orações Eucarísticas e as orações finais." },
+      { "type": "card", "icon": "ic-missal", "title": "Por que as fitas?", "text": "O Missal tem fitas coloridas. O acólito marca as páginas ANTES da Missa, para o padre não precisar procurar nada durante a celebração." },
+      { "type": "card", "icon": "ic-folheto", "title": "Próprio do dia", "text": "O Próprio do Tempo tem as orações de cada semana do ano litúrgico (Advento, Natal, Quaresma, Páscoa e Tempo Comum). O Próprio dos Santos tem as festas dos santos." },
+      { "type": "card", "icon": "ic-missal", "title": "Ordinário e Prefácio", "text": "O Ordinário reúne as partes que se repetem em toda Missa. O Prefácio é o hino de ação de graças que abre a Oração Eucarística: “O Senhor esteja convosco… Corações ao alto!”" },
+      { "type": "card", "icon": "ic-calice", "title": "Oração Eucarística", "text": "É o coração da Missa, com a consagração do pão e do vinho. As mais usadas são a II e a III. A IV tem prefácio próprio, por isso não se usa com outro prefácio." },
+      { "type": "quiz", "icon": "ic-missal", "question": "Onde fica a oração do dia de hoje?", "options": ["No Próprio (do Tempo ou dos Santos)", "No Ordinário da Missa", "Nos Prefácios"], "answer": 0, "explain": "A oração do dia muda conforme a celebração, por isso fica no Próprio." },
+      { "type": "quiz", "icon": "ic-missal", "question": "Qual Oração Eucarística tem prefácio próprio?", "options": ["Oração Eucarística II", "Oração Eucarística IV", "Oração Eucarística III"], "answer": 1, "explain": "A Oração Eucarística IV tem prefácio próprio e não combina com o prefácio do dia." },
+      { "type": "quiz", "icon": "ic-folheto", "question": "Dia de semana do Advento, antes de 17 de dezembro. Qual prefácio?", "options": ["Prefácio Pascal I", "Prefácio Comum IV", "Prefácio do Advento I"], "answer": 2, "explain": "Até 16 de dezembro usa-se o Prefácio do Advento I; de 17 a 24, o Advento II." },
+      { "type": "marking", "book": "missal", "title": "Agora é com você: marque o Missal da missa de treino" }
+    ]
+  },
+  {
+    "id": "lecionario",
+    "title": "O Lecionário",
+    "subtitle": "Os três volumes e os anos A, B e C",
+    "icon": "ic-lecionario",
+    "color": "#2f6fb0",
+    "xp": 60,
+    "steps": [
+      { "type": "card", "icon": "ic-lecionario", "title": "O livro das leituras", "text": "O Lecionário traz as leituras da Missa. No Brasil usamos três volumes: Dominical, Semanal e Santoral." },
+      { "type": "card", "icon": "ic-lecionario", "title": "Qual volume usar?", "text": "Dominical: domingos e solenidades. Semanal: dias de semana. Santoral: festas e memórias dos santos." },
+      { "type": "card", "icon": "ic-evangeliario", "title": "Anos A, B e C", "text": "Nos domingos, as leituras seguem um ciclo de três anos. Ano A: Evangelho de Mateus. Ano B: Marcos. Ano C: Lucas. O ano litúrgico começa no 1º Domingo do Advento." },
+      { "type": "card", "icon": "ic-lecionario", "title": "Anos I e II", "text": "Nos dias de semana do Tempo Comum, a 1ª leitura muda conforme o ano: Ano I (ímpar) ou Ano II (par). O Evangelho é o mesmo nos dois anos." },
+      { "type": "card", "icon": "ic-lecionario", "title": "Quantas leituras?", "text": "Domingos e solenidades: 1ª leitura, Salmo, 2ª leitura e Evangelho. Dias de semana: 1ª leitura, Salmo e Evangelho." },
+      { "type": "quiz", "icon": "ic-lecionario", "question": "É domingo. Qual lecionário vai para o ambão?", "options": ["Lecionário Dominical", "Lecionário Semanal", "Lecionário Santoral"], "answer": 0, "explain": "Domingos e solenidades usam o Lecionário Dominical." },
+      { "type": "quiz", "icon": "ic-lecionario", "question": "Terça-feira do Tempo Comum, sem festa de santo. Qual lecionário?", "options": ["Dominical", "Semanal", "Santoral"], "answer": 1, "explain": "Dia de semana comum usa o Lecionário Semanal (ano I ou II)." },
+      { "type": "quiz", "icon": "ic-evangeliario", "question": "No Ano B, qual Evangelho é lido nos domingos?", "options": ["Mateus", "Lucas", "Marcos"], "answer": 2, "explain": "Ano A: Mateus; Ano B: Marcos; Ano C: Lucas." },
+      { "type": "marking", "book": "lecionario", "title": "Escolha o lecionário certo e marque as leituras" }
+    ]
+  },
+  {
+    "id": "ofertorio",
+    "title": "Altar e Ofertório",
+    "subtitle": "Os objetos e a ordem da preparação",
+    "icon": "ic-calice",
+    "color": "#c8932b",
+    "xp": 70,
+    "steps": [
+      { "type": "card", "icon": "ic-corporal", "title": "Corporal", "text": "Pano branco quadrado, estendido no centro do altar. Sobre ele ficam o cálice e a patena." },
+      { "type": "card", "icon": "ic-calice", "title": "Cálice, sanguíneo e pala", "text": "O cálice recebe o vinho. O sanguíneo (purificatório) é o pano para enxugá-lo. A pala é um cartão revestido de linho que cobre o cálice." },
+      { "type": "card", "icon": "ic-patena", "title": "Patena e âmbula", "text": "A patena é o pratinho com a hóstia do padre. A âmbula (ou cibório) guarda as hóstias para a comunhão dos fiéis." },
+      { "type": "card", "icon": "ic-galhetas", "title": "Galhetas", "text": "Duas pequenas jarras: uma com vinho e outra com água. O acólito apresenta primeiro o vinho e depois a água; o padre põe um pouco de água no vinho." },
+      { "type": "card", "icon": "ic-lavabo", "title": "Lavabo", "text": "Jarra e bacia para o padre lavar as mãos, rezando em silêncio. Depois, o acólito entrega o manustérgio (toalhinha)." },
+      { "type": "order", "prompt": "Coloque na ordem a preparação das oferendas", "items": [
+        { "id": "corporal", "label": "Estender o corporal no altar", "icon": "ic-corporal" },
+        { "id": "calice", "label": "Levar o Missal e o cálice ao altar", "icon": "ic-calice" },
+        { "id": "patena", "label": "Apresentar o pão (patena e âmbula)", "icon": "ic-patena" },
+        { "id": "vinho", "label": "Apresentar a galheta do vinho", "icon": "ic-galhetas" },
+        { "id": "agua", "label": "Apresentar a galheta da água", "icon": "ic-galhetas" },
+        { "id": "lavabo", "label": "Derramar a água do lavabo", "icon": "ic-lavabo" },
+        { "id": "toalha", "label": "Entregar o manustérgio", "icon": "ic-manustergio" }
+      ], "explain": "Primeiro o corporal, depois o cálice; as oferendas de pão e vinho; a água no vinho; por fim, o lavabo e a toalha." },
+      { "type": "quiz", "icon": "ic-corporal", "question": "Onde o cálice e a patena ficam no altar?", "options": ["Sobre o corporal", "Sobre o Missal", "Na credência, durante toda a Missa"], "answer": 0, "explain": "O corporal é estendido no centro do altar para receber o cálice e a patena." },
+      { "type": "quiz", "icon": "ic-lavabo", "question": "Para que serve o lavabo?", "options": ["Para encher o cálice", "Para o padre lavar as mãos", "Para limpar o altar"], "answer": 1, "explain": "No lavabo o padre lava as mãos, pedindo a Deus que o purifique." }
+    ]
+  },
+  {
+    "id": "procissao",
+    "title": "Procissão de Entrada",
+    "subtitle": "Quem vai na frente e onde fica cada um",
+    "icon": "ic-cruz",
+    "color": "#7b2fa0",
+    "xp": 70,
+    "steps": [
+      { "type": "card", "icon": "ic-cruz", "title": "A procissão", "text": "Enquanto se canta o canto de entrada, os ministros caminham do fundo da igreja até o altar. É o povo de Deus a caminho!" },
+      { "type": "card", "icon": "ic-turibulo", "title": "Turiferário", "text": "Quando se usa incenso, o turiferário vai à frente com o turíbulo fumegando. Ao lado pode ir o naveteiro, com a naveta de incenso." },
+      { "type": "card", "icon": "ic-vela", "title": "Cruz e velas", "text": "Depois vem a cruz processional, entre dois acólitos com velas acesas (ceroferários)." },
+      { "type": "card", "icon": "ic-evangeliario", "title": "Evangeliário", "text": "O leitor pode levar o Evangeliário um pouco elevado (o Lecionário não vai na procissão). Se houver diácono, é ele quem leva o Evangeliário, logo antes do padre." },
+      { "type": "order", "prompt": "Monte a procissão de entrada (da frente para trás)", "items": [
+        { "id": "turiferario", "label": "Turiferário (incenso)", "icon": "ic-turibulo" },
+        { "id": "cruz", "label": "Cruz entre duas velas", "icon": "ic-cruz" },
+        { "id": "acolitos", "label": "Acólitos e coroinhas", "icon": "ic-acolito" },
+        { "id": "leitor", "label": "Leitores", "icon": "ic-leitor" },
+        { "id": "diacono", "label": "Diácono com o Evangeliário", "icon": "ic-evangeliario" },
+        { "id": "padre", "label": "Sacerdote que preside", "icon": "ic-padre" }
+      ], "explain": "Incenso, cruz com as velas, acólitos, leitores, diácono com o Evangeliário e, por último, o sacerdote." },
+      { "type": "card", "icon": "ic-vela", "title": "Chegando ao altar", "text": "Todos fazem inclinação profunda ao altar (genuflexão, se o sacrário estiver no presbitério). A cruz fica junto do altar, as velas junto ou sobre o altar, e o Evangeliário é colocado sobre o altar." },
+      { "type": "quiz", "icon": "ic-turibulo", "question": "Quando há incenso, quem abre a procissão?", "options": ["O cruciferário", "O turiferário", "O padre"], "answer": 1, "explain": "O turiferário, com o turíbulo, vai à frente de todos." },
+      { "type": "quiz", "icon": "ic-evangeliario", "question": "Qual livro pode ir na procissão de entrada?", "options": ["O Evangeliário", "O Lecionário", "O Missal"], "answer": 0, "explain": "O Evangeliário vai na procissão e é colocado sobre o altar. O Lecionário já fica no ambão." }
+    ]
+  },
+  {
+    "id": "bispo",
+    "title": "Missa com o Bispo",
+    "subtitle": "Mitra, báculo e os acólitos das insígnias",
+    "icon": "ic-mitra",
+    "color": "#d4a83a",
+    "xp": 80,
+    "steps": [
+      { "type": "card", "icon": "ic-bispo", "title": "Quando o bispo preside", "text": "O bispo é o pastor da diocese. Na Missa presidida por ele aparecem sinais próprios: mitra, báculo, solidéu, anel e cruz peitoral." },
+      { "type": "card", "icon": "ic-mitra", "title": "Mitra", "text": "O chapéu litúrgico do bispo. Ele a usa sentado, na procissão, na homilia e na bênção. Tira a mitra para rezar as orações e durante toda a Oração Eucarística." },
+      { "type": "card", "icon": "ic-baculo", "title": "Báculo", "text": "O cajado do pastor. O bispo o leva na procissão, segura o báculo enquanto ouve o Evangelho (de pé e sem mitra), pode usá-lo na homilia e o retoma para a bênção final." },
+      { "type": "card", "icon": "ic-vimpa", "title": "Acólitos das insígnias", "text": "Um acólito cuida da mitra e outro do báculo. Eles usam as vimpas, véus sobre os ombros que cobrem as mãos ao segurar as insígnias. Outro acólito segura o livro diante do bispo na cadeira." },
+      { "type": "card", "icon": "ic-solideu", "title": "Solidéu", "text": "O pequeno barrete roxo do bispo. Ele o tira para a Oração Eucarística e volta a usá-lo depois da comunhão." },
+      { "type": "order", "prompt": "Procissão de entrada com o bispo (da frente para trás)", "items": [
+        { "id": "turiferario", "label": "Turiferário", "icon": "ic-turibulo" },
+        { "id": "cruz", "label": "Cruz entre velas", "icon": "ic-cruz" },
+        { "id": "acolitos", "label": "Acólitos", "icon": "ic-acolito" },
+        { "id": "diacono", "label": "Diácono com o Evangeliário", "icon": "ic-evangeliario" },
+        { "id": "presbiteros", "label": "Presbíteros concelebrantes", "icon": "ic-padre" },
+        { "id": "bispo", "label": "Bispo", "icon": "ic-bispo" },
+        { "id": "insignias", "label": "Acólitos do livro, mitra e báculo", "icon": "ic-vimpa" }
+      ], "explain": "Os acólitos do livro, da mitra e do báculo caminham logo atrás do bispo." },
+      { "type": "quiz", "icon": "ic-baculo", "question": "Como o bispo ouve o Evangelho?", "options": ["Sentado, com mitra", "De pé, sem mitra, segurando o báculo", "Ajoelhado"], "answer": 1, "explain": "Ele fica de pé, sem mitra, segurando o báculo." },
+      { "type": "quiz", "icon": "ic-mitra", "question": "Durante a Oração Eucarística, o bispo está…", "options": ["Com mitra", "Sem mitra", "Com mitra e báculo"], "answer": 1, "explain": "A mitra é retirada para as orações e para toda a Oração Eucarística." },
+      { "type": "quiz", "icon": "ic-vimpa", "question": "Como o acólito segura a mitra e o báculo?", "options": ["Com as mãos cobertas pelas vimpas", "Com luvas brancas", "Diretamente com as mãos"], "answer": 0, "explain": "As vimpas são véus que cobrem as mãos de quem segura as insígnias." }
+    ]
+  }
+]

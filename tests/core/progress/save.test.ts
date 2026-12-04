@@ -26,9 +26,10 @@ class MemStorage implements StorageAdapter {
 }
 
 describe('save', () => {
-  it('novo save começa no treino, roupa comum, versão 1', () => {
+  it('novo save começa no treino, roupa comum, versão 2', () => {
     const s = newSave();
-    expect(s.schemaVersion).toBe(1);
+    expect(s.schemaVersion).toBe(2);
+    expect(s.progress.xp).toBe(0);
     expect(s.campaign.phase).toBe('treino');
     expect(s.training.step).toBe('chegada');
     expect(s.player.outfit).toBe('comum');

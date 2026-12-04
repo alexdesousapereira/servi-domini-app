@@ -1,27 +1,100 @@
 {
  "id": "exterior",
  "name": "Praça da Igreja",
+ "floor": "=",
  "width": 30,
  "height": 18,
  "tiles": [
-  "TTTTTTTTTTTTTWWWWTTTTTTTTTTTTT",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWWWWWWWWW,,,,,,,T",
-  "T,,,,,,,WWWWWWDDWWWWWW,,,,,,,T",
-  "T,,,======================,,,T",
-  "T,,,======================T,,T",
-  "T,,,==FF==============FF==,,,T",
-  "T,,,======================,,,T",
-  "T,T,======================,,,T",
-  "T,,,======================,,,T",
-  "T,,,==FF==============FF==,,,T",
-  "T,,,======================,T,T",
-  "T,,,======================,,,T",
-  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  "T,,,,,,,,WWWWWWWWWWWW,,,,,,,,T",
+  "T,,,,,BB,WWWWWWWWWWWW,,,T,,,,T",
+  "T,T,,,BB,WWWWWWWWWWWW,,,,,,,,T",
+  "T,,,,,BB,WWWWWWWWWWWW,,,,,,,,T",
+  "T,,,,,BB,WWWWWWWWWWWW,,,,,,,,T",
+  "T,,,,,BB,WWWWWWWWWWWW,,,,,,T,T",
+  "T,,,T,BB,WWWWWWWWWWWW,,,,,,,,T",
+  "T,,,,,BB,WWWWWDDWWWWW,,,,,,,,T",
+  "T,,,GGGGGGGG======GGGGGGGG,,,T",
+  "T===L====================L===T",
+  "T=====FF==============FF=====T",
+  "T=T==========================T",
+  "T=========NN======NN=======T=T",
+  "T=====FF==============FF=====T",
+  "T===L====================L===T",
+  "T============================T",
+  "TRRRRRRRRRRRRRRRRRRRRRRRRRRRRT",
+  "TRRRRRRRRRRRRRRRRRRRRRRRRRRRRT"
+ ],
+ "decor": [
+  {
+   "sprite": "facade",
+   "x": 9,
+   "y": 8
+  },
+  {
+   "sprite": "tower",
+   "x": 6,
+   "y": 8
+  },
+  {
+   "sprite": "palm",
+   "x": 2,
+   "y": 3
+  },
+  {
+   "sprite": "palm",
+   "x": 4,
+   "y": 7
+  },
+  {
+   "sprite": "palm",
+   "x": 24,
+   "y": 2
+  },
+  {
+   "sprite": "palm",
+   "x": 27,
+   "y": 6
+  },
+  {
+   "sprite": "palm",
+   "x": 2,
+   "y": 12
+  },
+  {
+   "sprite": "palm",
+   "x": 27,
+   "y": 13
+  },
+  {
+   "sprite": "bench",
+   "x": 10,
+   "y": 13
+  },
+  {
+   "sprite": "bench",
+   "x": 18,
+   "y": 13
+  },
+  {
+   "sprite": "lamp",
+   "x": 4,
+   "y": 10
+  },
+  {
+   "sprite": "lamp",
+   "x": 25,
+   "y": 10
+  },
+  {
+   "sprite": "lamp",
+   "x": 4,
+   "y": 15
+  },
+  {
+   "sprite": "lamp",
+   "x": 25,
+   "y": 15
+  }
  ],
  "doors": [
   {
@@ -41,11 +114,11 @@
  ],
  "spawns": {
   "start": [
-   14,
-   14
+   15,
+   13
   ],
   "from-nave": [
-   14,
+   15,
    9
   ]
  },

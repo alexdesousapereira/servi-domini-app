@@ -1,14 +1,14 @@
 import Phaser from 'phaser';
-import { createPlaceholderTextures } from '../textures';
+import { createArt } from '../art';
 
-/** Gera a arte provisória e vai para o título. (Quando houver arte final, o carregamento entra aqui.) */
+/** Gera toda a arte (pixel art desenhada por código) e vai para o título. */
 export class BootScene extends Phaser.Scene {
   constructor() {
     super('Boot');
   }
 
   create(): void {
-    createPlaceholderTextures(this);
+    createArt(this);
     this.scene.start('Title');
   }
 }

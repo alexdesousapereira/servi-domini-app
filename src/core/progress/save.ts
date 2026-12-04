@@ -7,7 +7,19 @@ import { migrate, SaveError } from './migrations';
 
 export const SAVE_KEY = 'servi-domini/save';
 export const BACKUP_KEY = 'servi-domini/save.bak';
-export const CURRENT_SCHEMA_VERSION = 1;
+export const CURRENT_SCHEMA_VERSION = 2;
+
+/** v2: trilha de aprendizado, XP, missões do dia e sequência. */
+export interface Progress {
+  xp: number;
+  lessons: Record<string, { stars: number }>;
+  daily: { date: IsoDate; done: string[] };
+  streak: { count: number; lastDate?: IsoDate };
+}
+
+export function newProgress(): Progress {
+  return { xp: 0, lessons: {}, daily: { date: '', done: [] }, streak: { count: 0 } };
+}
 
 export type CampaignPhase = 'treino' | 'preparacao' | 'campanha' | 'encerrada' | 'livre';
 
@@ -36,6 +48,7 @@ export interface GameSave {
   flags: Record<string, boolean | number | string>;
   player: PlayerState;
   stats: { massesServed: number; perfectMarkings: number };
+  progress: Progress;
 }
 
 export function newSave(): GameSave {
@@ -49,6 +62,7 @@ export function newSave(): GameSave {
     flags: {},
     player: { outfit: 'comum', location: 'exterior', x: -1, y: -1 },
     stats: { massesServed: 0, perfectMarkings: 0 },
+    progress: newProgress(),
   };
 }
 

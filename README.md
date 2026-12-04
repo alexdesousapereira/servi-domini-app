@@ -39,5 +39,14 @@ npm run build    # build de produção em dist/
 
 ## Estado atual
 
-MVP **US1 – Treino de acólito** (arte provisória gerada por código). Próximas fatias: marcação
-da missa do dia real (US2), grupo de mensagens (US3), agenda e campanha (US4), Android/iOS.
+Jogo de **aprendizado para acólitos** ([spec 002](specs/002-trilha-aprendizado/spec.md)):
+
+- **Trilha de lições**: Primeiro dia (no mundo da igreja) → Missal → Lecionário → Altar e
+  Ofertório → Procissão de Entrada → Missa com o Bispo. Cartões, quiz, ordenar e marcar livros,
+  com estrelas e XP.
+- **Missões do dia** com a liturgia real de hoje (calendário calculado em `src/core/liturgy`):
+  ler o **folheto**, marcar o Missal, marcar o Lecionário, fazer uma lição. Sequência de dias 🔥.
+- Visual em pixel art desenhada por código (`src/game/art/`), retratos detalhados e interface
+  estilo jogo de celular.
+
+Próximas fatias: memórias dos santos no calendário, grupo de mensagens, agenda, Android/iOS.

@@ -11,6 +11,11 @@ export type Rank = 'solenidade' | 'domingo' | 'festa' | 'memoria' | 'memoria-fac
 export type LiturgicalColor = 'branco' | 'vermelho' | 'verde' | 'roxo' | 'rosa' | 'preto';
 export type LectionaryVolume = 'dominical' | 'semanal' | 'santoral';
 
+export interface SectionRef {
+  id: string;
+  label: string;
+}
+
 export interface Celebration {
   date: IsoDate;
   id: string;
@@ -23,6 +28,16 @@ export interface Celebration {
   readingsKey: string;
   lectionaryVolume: LectionaryVolume;
   simplification: boolean;
+  /** Ex.: "1ª Semana do Advento", "Tempo Comum — 14ª semana". */
+  seasonLabel?: string;
+  sundayCycle?: 'A' | 'B' | 'C';
+  weekdayCycle?: 'I' | 'II';
+  /** Formulário do Missal (Próprio do Tempo ou dos Santos). */
+  proprio?: SectionRef;
+  /** Prefácios aceitos (ids do Missal). */
+  prefaces?: string[];
+  /** Seção do lecionário com as leituras do dia. */
+  lectionary?: SectionRef;
 }
 
 export interface ReadingRef {
@@ -49,6 +64,8 @@ export interface Section {
   label: string;
   page: number;
   group: string;
+  /** Subgrupo para filtrar listas longas (ex.: prefácios "Advento", "Páscoa"). */
+  sub?: string;
 }
 
 export interface Book {

@@ -1,25 +1,65 @@
 {
  "id": "sacristia",
  "name": "Sacristia",
+ "floor": ".",
  "width": 16,
- "height": 11,
+ "height": 12,
  "tiles": [
   "################",
-  "#.KKK..KKKKK...#",
+  "#VVVVVVVVVVVVVV#",
+  "#.KKK..KKKKK..K#",
   "#..............#",
   "#..............#",
   "#..............#",
-  "D.....KKKK.....#",
-  "#.....KKKK...K.#",
+  "D....KKKK......#",
+  "#....KKKK....K.#",
   "#..............#",
   "#............K.#",
   "#..............#",
   "################"
  ],
+ "decor": [
+  {
+   "sprite": "wardrobe",
+   "x": 2,
+   "y": 3
+  },
+  {
+   "sprite": "credence",
+   "x": 7,
+   "y": 3
+  },
+  {
+   "sprite": "plant",
+   "x": 14,
+   "y": 3
+  },
+  {
+   "sprite": "table",
+   "x": 5,
+   "y": 8
+  },
+  {
+   "sprite": "crucifix",
+   "x": 12.25,
+   "y": 1.6,
+   "layer": "below"
+  },
+  {
+   "sprite": "lectern",
+   "x": 13,
+   "y": 8
+  },
+  {
+   "sprite": "bookstand",
+   "x": 13,
+   "y": 10
+  }
+ ],
  "doors": [
   {
    "x": 0,
-   "y": 5,
+   "y": 6,
    "to": "nave",
    "spawn": "from-sacristia"
   }
@@ -27,52 +67,63 @@
  "spawns": {
   "from-nave": [
    1,
-   5
+   6
   ]
  },
  "objects": [
   {
    "id": "armario",
    "x": 3,
-   "y": 1,
-   "dialog": "armario"
+   "y": 2,
+   "dialog": "armario",
+   "label": "Vestir"
   },
   {
    "id": "galhetas",
    "x": 7,
-   "y": 1,
-   "dialog": "galhetas"
+   "y": 2,
+   "dialog": "galhetas",
+   "label": "Ver",
+   "lift": 18
   },
   {
    "id": "calice",
    "x": 9,
-   "y": 1,
-   "dialog": "calice"
+   "y": 2,
+   "dialog": "calice",
+   "label": "Ver",
+   "lift": 18
   },
   {
    "id": "sineta",
    "x": 11,
-   "y": 1,
-   "dialog": "sineta"
+   "y": 2,
+   "dialog": "sineta",
+   "label": "Ver",
+   "lift": 18
   },
   {
    "id": "missal",
    "x": 13,
-   "y": 6,
-   "dialog": "missal"
+   "y": 7,
+   "dialog": "missal",
+   "label": "Abrir",
+   "lift": 30
   },
   {
    "id": "lecionario",
    "x": 13,
-   "y": 8,
-   "dialog": "lecionario"
+   "y": 9,
+   "dialog": "lecionario",
+   "label": "Abrir",
+   "lift": 28
   }
  ],
  "npcs": [
   {
    "id": "heliara",
    "x": 10,
-   "y": 4,
+   "y": 5,
    "exceptSteps": [
     "chegada"
    ]

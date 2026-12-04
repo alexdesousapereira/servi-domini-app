@@ -1,25 +1,387 @@
 {
-  "id": "missal",
-  "name": "Missal Romano",
-  "sections": [
-    { "id": "proprio-advento-1-dom", "label": "Advento — 1º Domingo", "page": 12, "group": "proprio" },
-    { "id": "proprio-quaresma-1-dom", "label": "Quaresma — 1º Domingo", "page": 98, "group": "proprio" },
-    { "id": "proprio-pascoa-dom", "label": "Domingo da Páscoa", "page": 172, "group": "proprio" },
-    { "id": "proprio-to-14", "label": "Tempo Comum — 14ª Semana", "page": 254, "group": "proprio" },
-    { "id": "proprio-to-15", "label": "Tempo Comum — 15ª Semana", "page": 256, "group": "proprio" },
-    { "id": "proprio-comum-santos", "label": "Comum dos Santos", "page": 610, "group": "proprio" },
-    { "id": "ordinario", "label": "Ordinário da Missa", "page": 401, "group": "ordinario" },
-    { "id": "prefacio-advento-1", "label": "Prefácio do Advento I", "page": 412, "group": "prefacio" },
-    { "id": "prefacio-quaresma-1", "label": "Prefácio da Quaresma I", "page": 420, "group": "prefacio" },
-    { "id": "prefacio-pascal-1", "label": "Prefácio Pascal I", "page": 430, "group": "prefacio" },
-    { "id": "prefacio-dominical-to-1", "label": "Prefácio dos Domingos do Tempo Comum I", "page": 440, "group": "prefacio" },
-    { "id": "prefacio-comum-1", "label": "Prefácio Comum I", "page": 456, "group": "prefacio" },
-    { "id": "prefacio-comum-2", "label": "Prefácio Comum II", "page": 457, "group": "prefacio" },
-    { "id": "prefacio-comum-3", "label": "Prefácio Comum III", "page": 458, "group": "prefacio" },
-    { "id": "prefacio-comum-4", "label": "Prefácio Comum IV", "page": 459, "group": "prefacio" },
-    { "id": "oe-1", "label": "Oração Eucarística I (Cânon Romano)", "page": 470, "group": "oracao-eucaristica" },
-    { "id": "oe-2", "label": "Oração Eucarística II", "page": 478, "group": "oracao-eucaristica" },
-    { "id": "oe-3", "label": "Oração Eucarística III", "page": 482, "group": "oracao-eucaristica" },
-    { "id": "oe-4", "label": "Oração Eucarística IV (com prefácio próprio)", "page": 488, "group": "oracao-eucaristica" }
-  ]
+ "id": "missal",
+ "name": "Missal Romano",
+ "sections": [
+  {
+   "id": "proprio-advento-1-dom",
+   "label": "Advento — 1º Domingo",
+   "page": 12,
+   "group": "proprio"
+  },
+  {
+   "id": "proprio-quaresma-1-dom",
+   "label": "Quaresma — 1º Domingo",
+   "page": 98,
+   "group": "proprio"
+  },
+  {
+   "id": "proprio-pascoa-dom",
+   "label": "Domingo da Páscoa",
+   "page": 172,
+   "group": "proprio"
+  },
+  {
+   "id": "proprio-to-14",
+   "label": "Tempo Comum — 14ª Semana",
+   "page": 254,
+   "group": "proprio"
+  },
+  {
+   "id": "proprio-to-15",
+   "label": "Tempo Comum — 15ª Semana",
+   "page": 256,
+   "group": "proprio"
+  },
+  {
+   "id": "proprio-comum-santos",
+   "label": "Comum dos Santos",
+   "page": 610,
+   "group": "proprio"
+  },
+  {
+   "id": "ordinario",
+   "label": "Ordinário da Missa",
+   "page": 401,
+   "group": "ordinario"
+  },
+  {
+   "id": "prefacio-advento-1",
+   "label": "Prefácio do Advento I",
+   "page": 410,
+   "group": "prefacio",
+   "sub": "Advento"
+  },
+  {
+   "id": "prefacio-advento-2",
+   "label": "Prefácio do Advento II",
+   "page": 412,
+   "group": "prefacio",
+   "sub": "Advento"
+  },
+  {
+   "id": "prefacio-natal-1",
+   "label": "Prefácio do Natal I",
+   "page": 414,
+   "group": "prefacio",
+   "sub": "Natal"
+  },
+  {
+   "id": "prefacio-natal-2",
+   "label": "Prefácio do Natal II",
+   "page": 416,
+   "group": "prefacio",
+   "sub": "Natal"
+  },
+  {
+   "id": "prefacio-natal-3",
+   "label": "Prefácio do Natal III",
+   "page": 418,
+   "group": "prefacio",
+   "sub": "Natal"
+  },
+  {
+   "id": "prefacio-epifania",
+   "label": "Prefácio da Epifania",
+   "page": 420,
+   "group": "prefacio",
+   "sub": "Natal"
+  },
+  {
+   "id": "prefacio-quaresma-1",
+   "label": "Prefácio da Quaresma I",
+   "page": 422,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-quaresma-2",
+   "label": "Prefácio da Quaresma II",
+   "page": 424,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-quaresma-3",
+   "label": "Prefácio da Quaresma III",
+   "page": 426,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-quaresma-4",
+   "label": "Prefácio da Quaresma IV",
+   "page": 428,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-paixao-1",
+   "label": "Prefácio da Paixão do Senhor I",
+   "page": 430,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-paixao-2",
+   "label": "Prefácio da Paixão do Senhor II",
+   "page": 432,
+   "group": "prefacio",
+   "sub": "Quaresma"
+  },
+  {
+   "id": "prefacio-pascal-1",
+   "label": "Prefácio Pascal I",
+   "page": 434,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-pascal-2",
+   "label": "Prefácio Pascal II",
+   "page": 436,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-pascal-3",
+   "label": "Prefácio Pascal III",
+   "page": 438,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-pascal-4",
+   "label": "Prefácio Pascal IV",
+   "page": 440,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-pascal-5",
+   "label": "Prefácio Pascal V",
+   "page": 442,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-ascensao-1",
+   "label": "Prefácio da Ascensão I",
+   "page": 444,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-ascensao-2",
+   "label": "Prefácio da Ascensão II",
+   "page": 446,
+   "group": "prefacio",
+   "sub": "Páscoa"
+  },
+  {
+   "id": "prefacio-dominical-to-1",
+   "label": "Prefácio dos Domingos do T. Comum I",
+   "page": 448,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-2",
+   "label": "Prefácio dos Domingos do T. Comum II",
+   "page": 450,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-3",
+   "label": "Prefácio dos Domingos do T. Comum III",
+   "page": 452,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-4",
+   "label": "Prefácio dos Domingos do T. Comum IV",
+   "page": 454,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-5",
+   "label": "Prefácio dos Domingos do T. Comum V",
+   "page": 456,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-6",
+   "label": "Prefácio dos Domingos do T. Comum VI",
+   "page": 458,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-7",
+   "label": "Prefácio dos Domingos do T. Comum VII",
+   "page": 460,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-dominical-to-8",
+   "label": "Prefácio dos Domingos do T. Comum VIII",
+   "page": 462,
+   "group": "prefacio",
+   "sub": "Domingos TC"
+  },
+  {
+   "id": "prefacio-comum-1",
+   "label": "Prefácio Comum I",
+   "page": 464,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-comum-2",
+   "label": "Prefácio Comum II",
+   "page": 466,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-comum-3",
+   "label": "Prefácio Comum III",
+   "page": 468,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-comum-4",
+   "label": "Prefácio Comum IV",
+   "page": 470,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-comum-5",
+   "label": "Prefácio Comum V",
+   "page": 472,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-comum-6",
+   "label": "Prefácio Comum VI",
+   "page": 474,
+   "group": "prefacio",
+   "sub": "Comum"
+  },
+  {
+   "id": "prefacio-maria-1",
+   "label": "Prefácio de Nossa Senhora I",
+   "page": 476,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-maria-2",
+   "label": "Prefácio de Nossa Senhora II",
+   "page": 478,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-apostolos-1",
+   "label": "Prefácio dos Apóstolos I",
+   "page": 480,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-apostolos-2",
+   "label": "Prefácio dos Apóstolos II",
+   "page": 482,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-martires",
+   "label": "Prefácio dos Mártires",
+   "page": 484,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-santos-1",
+   "label": "Prefácio dos Santos I",
+   "page": 486,
+   "group": "prefacio",
+   "sub": "Santos"
+  },
+  {
+   "id": "prefacio-defuntos-1",
+   "label": "Prefácio dos Fiéis Defuntos I",
+   "page": 488,
+   "group": "prefacio",
+   "sub": "Defuntos"
+  },
+  {
+   "id": "prefacio-defuntos-2",
+   "label": "Prefácio dos Fiéis Defuntos II",
+   "page": 490,
+   "group": "prefacio",
+   "sub": "Defuntos"
+  },
+  {
+   "id": "prefacio-defuntos-3",
+   "label": "Prefácio dos Fiéis Defuntos III",
+   "page": 492,
+   "group": "prefacio",
+   "sub": "Defuntos"
+  },
+  {
+   "id": "prefacio-defuntos-4",
+   "label": "Prefácio dos Fiéis Defuntos IV",
+   "page": 494,
+   "group": "prefacio",
+   "sub": "Defuntos"
+  },
+  {
+   "id": "prefacio-defuntos-5",
+   "label": "Prefácio dos Fiéis Defuntos V",
+   "page": 496,
+   "group": "prefacio",
+   "sub": "Defuntos"
+  },
+  {
+   "id": "prefacio-proprio",
+   "label": "Prefácio próprio da celebração",
+   "page": 498,
+   "group": "prefacio",
+   "sub": "Próprio"
+  },
+  {
+   "id": "oe-1",
+   "label": "Oração Eucarística I (Cânon Romano)",
+   "page": 520,
+   "group": "oracao-eucaristica"
+  },
+  {
+   "id": "oe-2",
+   "label": "Oração Eucarística II",
+   "page": 528,
+   "group": "oracao-eucaristica"
+  },
+  {
+   "id": "oe-3",
+   "label": "Oração Eucarística III",
+   "page": 532,
+   "group": "oracao-eucaristica"
+  },
+  {
+   "id": "oe-4",
+   "label": "Oração Eucarística IV (com prefácio próprio)",
+   "page": 538,
+   "group": "oracao-eucaristica"
+  }
+ ]
 }
